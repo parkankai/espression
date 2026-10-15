@@ -1,17 +1,17 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
+import Fretboard from './components/Fretboard'
 import './App.css'
 
 function App() {
-
   return (
-	<main>
-		<h1>espression</h1>
-		<p>guitar learning</p>
-	</main>
-	)
+    <main className="app">
+      <header>
+        <h1>espression</h1>
+        <p>dis mai guitar</p>
+      </header>
+
+      <Fretboard />
+    </main>
+  )
 }
 
 export default App
