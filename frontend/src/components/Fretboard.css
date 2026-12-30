@@ -41,6 +41,12 @@
 }
 
 .fret {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
   position: relative;
   display: grid;
   place-items: center;
@@ -49,6 +55,7 @@
 
 /* Draw a horizontal guitar string through each fret. */
 .fret::after {
+  pointer-events: none;
   content: '';
   position: absolute;
   right: 0;
@@ -59,6 +66,7 @@
 }
 
 .note {
+  opacity: 0;
   position: relative;
   z-index: 1;
   display: grid;
@@ -70,6 +78,18 @@
   color: white;
   font-size: 13px;
   font-weight: 700;
+}
+
+.fret:hover .note,
+.fret:focus-visible .note {
+  opacity: 1;
+  background: #fffaf3;
+  color: #332820;
+}
+
+.fret:focus-visible {
+  outline: 3px solid #806448;
+  outline-offset: -3px;
 }
 
 .fret-marker {
